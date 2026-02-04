@@ -1,0 +1,768 @@
+Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
+
+        Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
+
+
+        Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
+
+
+
+        Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
+
+
+
+        Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
+
+
+
+        Name: Abdulganiyu Zainab Ometere
+
+Assignments:
+1. Read on Error handling, show some examples to show that you understand it.
+2. Read on best practices on how to project structure of express application.
+3. read on database (mongoDB/MYSQL).
+
+
+
+Answers:
+1. Read on Error handling, show some examples to show that you understand it.
+
+Error handling - this means detecting, managing, and responding to problems that happen while the server is running.
+It is used in controlling a server's response instead of letting crash or return   confusing messages.
+
+   When an Errror is not well handled, the server send raw failure message instead of clear error responses. 
+   It returns a confusing message and leave the user confused.
+
+   When an Error is well handled, it prevents the server from crashing.
+   It helps the server send back a clear message usually in JSON with status code that tells the user what went wrong.
+
+   for example: 
+   a. When filling a form,instead of giving out a full stack up messages when the user jumped the part where he is 
+   to fill in his email, which can be confusing, the error message can be handled by putting a clear pop up "email is required".
+   b. when a user fill in the wrong password instead of a full stack up message, the error can be handled by the the server sending a clear pop up "Invalid password".
+
+2. Read on best practices on how to project structure of express application.
+
+    a. Keep a clear folder stucture:
+        Organize your files logically instead of putting everything in index.js.
+
+            project-name/
+            │── src/
+            │   ├── controllers/  
+            │   ├── routes/        
+            │   ├── models/        
+            │   ├── middleware/    
+            │   ├── utils/         
+            │   ├── config/        
+            │   └── app.js         
+            
+    Files can be organized using this format.
+
+    b. Separate Concerns
+
+        -Routes: should only define endpoints (/users, /products).
+
+        -Controllers: contain logic for handling requests & responses.
+
+        -Models: define how data is structured (DB layer).
+
+        -Middleware: reusable logic (auth, logging, error handling).     
+
+    c. Use Environment Variables
+
+        Never hardcode secrets or database URLs.
+          -Store them in a .env file.
+          -Load with dotenv.
+
+    d. Centralized Error handling.
+
+       -Use a global error handler middleware instead of using try/catch everywhere  
+
+    e. Use Async/Await with Error Handling.
+
+       -Avoid callback   
+
+    f. Version your APIs.
+
+       -Versioning helps to avoid breaking changes.
+
+    g. Testing.
+
+       -Create a testing folder to help catch bug early.    
+
+3. read on database (mongoDB/MSQL).
+
+   Database is the structured collection of data that is stored, organized, and managed so it can be easily accessed, modified and retrieved by applications.
+   It is like a digital filling cabinet. instead of storing papers it stores data.
+ 
+   Database is used to store data permanently.
+   It is used to organize data so it it easy to search and retrieved.
+   It allows for multiple users application.
+
+   MongoDB:
+
+   MongoDB is a type of NoSQL(No Structured Query Language)  database that stores data in a flexible, JSON-like format instead of traditional rows and columns.
+
+        -It’s document-oriented - data is stored as documents (similar to JavaScript objects).
+
+        -Each document is part of a collection (similar to a table in SQL).
+
+        -Very popular for web applications, especially with Node.js/Express.
+
+    Key Features of MongoDB
+
+        -Schema-less – You don’t need a fixed structure like in SQL.
+
+        -Scalable – Can handle huge amounts of data (used by companies like Facebook, eBay).
+
+        -Flexible – Easy to change and add new fields without breaking old data.
+
+        -Fast – Optimized for quick reads/writes, especially with unstructured data.
+
+        -Integrates with Node.js – Commonly used in the MERN stack (MongoDB, Express, React, Node).    
+
+    MYSQL:
+
+    MySQL is a Relational Database Management System (RDBMS).
+
+        -It stores data in tables made up of rows and columns.
+
+        -Uses SQL (Structured Query Language) to manage and query data.
+
+        -It is one of the most popular databases in the world — widely used in banking, e-commerce, and enterprise apps.
+
+
+    Key Features of MySQL
+
+        Structured Schema – Data must follow a predefined structure (tables with fixed columns).
+
+        Relationships – Supports foreign keys and joins to link data between tables.
+        
+        Security – Provides authentication and access control.
+
+        Widely Supported – Works with many programming languages (PHP, Java, Node.js, Python).
